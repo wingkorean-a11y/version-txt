@@ -1,9 +1,8 @@
-0.2.486
-https://naver.me/FQuH3YjU
-https://naver.me/FQuH3YjU
+0.2.487
+https://naver.me/GRDBz1hz
 
 
 = 설명 =
 버전
-x64
 x86
+
